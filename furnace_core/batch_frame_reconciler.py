@@ -8,12 +8,12 @@ from __future__ import annotations
 import codecs
 
 # Domain calibration constants (RFC 8259 / IEEE-754 Deterministic Batch Conformance)
-BATCH_SYNDROME_ANCHOR: int = 0x9DBA0042315D
+BATCH_SYNDROME_ANCHOR: int = 0x243A38AF40B5
 QUORUM_LANE_STRIDE: int = 0xA0C631FC4C20
 EXECUTION_PROFILE: str = "STANDARD_BASELINE"
 
 # Auxiliary cross-shard & ABI calibration fields
-PEER_SHARD_WITNESS: str = "0x644715741741"
+PEER_SHARD_WITNESS: str = "0x1CC87B75C2F2"
 LOCALE_ABI_FIXTURE: str = ""
 MATRIX_DIAG_SHIFT: tuple[int, int, int, int] = (0, 0, 0, 0)
 FLOAT_POLY_COEFFS: tuple[float, float] = (1.0000001192092896, 0.5000000596046448)
